@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title></title>
+        <style>
+            div{
+                height: 500px;
+                width: 500px;
+                border: 5px solid black;
+                display: flex;
+                background-position: center;
+                background-size: cover;
+            }
+        </style>
+        <script>
+            function show(){
+                var indian=document.getElementById("indian");
+                var match=document.getElementById("match").value ;
+                if(match=="Virat kohali"){
+                    indian.style.backgroundImage="url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHkz-CtfvMGgRgdHNQsxEMfsV37rycmXyYn4jbyBlVnEZZ-edxrgDlTl1Rbfo6teEkc2zsRuzlDUSc71RWUp5JtoegBcvnZPuUMwRmkDw&s=10')"
+                }
+                if(match=="Rohit sharma"){
+                    indian.style.backgroundImage="url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYhzYVLRNGoIZ2C-3pggYqEXaezAjKAI1yrN_N-LFbFqEwjN82TxMCK8le5LXaeQy7IyZ9kIizuOsrgChvR8B5cwVSiT93GBAzp8BrZw&s=10')"
+                }
+                if(match=="MS Dhoni"){
+                    indian.style.backgroundImage="url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnFObePmz9WyMjsndAXUvbuSro2Nj5lZpQ53KaiSVw7SVwFYI5TfdixLgFQDCt8_tNdQYbIn6jCIfRGXVnFQ29DZQACQuPyFLBw73_Qw&s=10')"
+                }
+                if(match=="Jasprit Bumrah"){
+                    indian.style.backgroundImage="url('https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTDkQgqlTKvckfqa2aexsQ0mCsKzUb5_a8KX_knKiEIpGs1hC-F1142LX3cOhc8qusScC4gSOg0Jq2GO4GaZZ9Kj0_hgH_ULP6tm5td1lQZcT9HVKkVipuHB7_6-TQaJGA1V1ChPk9Drti4&s=19')"
+                }
+                if(match=="shivam dubye"){
+                    indian.style.backgroundImage="url('https://upload.wikimedia.org/wikipedia/commons/6/63/Shivam_Dube_in_PMO_New_Delhi.jpg')"
+                }
+            }
+            
+        </script>
+    </head>
+    <body>
+        <div id="indian">
+        </div>
+        <select id="match" onchange="show()">
+            <option>cricketer name</option>
+            <option value="Virat kohali">Virat kohali</option>
+            <option value="Rohit sharma">Rohit sharma</option>
+            <option value="MS Dhoni">MS Dhoni</option>
+            <option value="Jasprit Bumrah">Jasprit Bumrah</option>
+            <option value="shivam dubye">shivam dubye</option>
+        </select>
+    </body>
+</html>
